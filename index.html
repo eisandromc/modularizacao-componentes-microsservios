@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Modularização, Componentes e Microsserviços</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <div>
+          <strong>Arquitetura na prática</strong>
+          <p>Mostrar os 3 conceitos com interface simples, navegação por rotas e exemplos de código didáticos.</p>
+        </div>
+      </div>
+
+      <nav class="nav" aria-label="Principal">
+        <a href="#/" data-link>Visão Geral</a>
+        <a href="#/modularizacao" data-link>Modularização</a>
+        <a href="#/componentes" data-link>Componentes</a>
+        <a href="#/microservicos" data-link>Microsserviços</a>
+        <a href="#/codigo" data-link>Código e Estrutura</a>
+      </nav>
+
+
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div>
+          <h1>Modularização, Componentes e Microsserviços</h1>
+        </div>
+        <a class="button ghost" href="#/codigo">Ver estrutura do projeto</a>
+      </header>
+
+      <section id="app" class="page" aria-live="polite"></section>
+    </main>
+  </div>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>
